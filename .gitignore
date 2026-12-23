@@ -1,0 +1,256 @@
+# ==================================================
+# AdaptiveDataJoin - Git Ignore Configuration
+# ==================================================
+
+
+# --------------------------------------------------
+# 1. Python
+# --------------------------------------------------
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python packaging
+*.egg
+*.egg-info/
+dist/
+.eggs/
+pip-wheel-metadata/
+
+# Python testing and analysis
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+
+# --------------------------------------------------
+# 2. C / C++
+# --------------------------------------------------
+
+# Object files
+*.o
+*.obj
+*.lo
+
+# Static libraries
+*.a
+*.lib
+
+# Shared libraries
+*.so
+*.so.*
+*.dll
+*.dylib
+
+# Executables
+*.exe
+*.out
+*.app
+
+# Debug symbols
+*.pdb
+*.ilk
+*.dSYM/
+
+# Precompiled headers
+*.gch
+*.pch
+
+# Compiler-generated files
+*.gcda
+*.gcno
+*.gcov
+
+
+# --------------------------------------------------
+# 3. CMake and Build Systems
+# --------------------------------------------------
+
+build/
+build-*/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+
+# Ninja
+.ninja_deps
+.ninja_log
+
+# Make
+*.d
+
+
+# --------------------------------------------------
+# 4. Excel and Input Datasets
+# --------------------------------------------------
+
+# Excel files
+*.xlsx
+*.xls
+*.xlsm
+*.xlsb
+
+# Other supported datasets
+*.csv
+*.tsv
+*.parquet
+*.arrow
+*.feather
+
+# Temporary Excel files
+~$*
+*.tmp
+
+
+# --------------------------------------------------
+# 5. Generated Reports and Intermediate Files
+# --------------------------------------------------
+
+output/
+outputs/
+reports/
+generated/
+temp/
+tmp/
+cache/
+
+# Intermediate processing data
+partitions/
+intermediate/
+spill/
+
+
+# --------------------------------------------------
+# 6. Credentials and Secrets
+# --------------------------------------------------
+
+.env
+.env.*
+!.env.example
+
+# Authentication credentials
+credentials.json
+secrets.json
+token.json
+tokens.json
+
+# Certificates and private keys
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local configuration containing secrets
+config.local.json
+settings.local.json
+
+
+# --------------------------------------------------
+# 7. Databases
+# --------------------------------------------------
+
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+
+
+# --------------------------------------------------
+# 8. Benchmarks and Profiling
+# --------------------------------------------------
+
+# Generated benchmark results
+benchmarks/results/
+benchmarks/output/
+
+# Profiling files
+*.prof
+*.profile
+*.pstats
+*.heap
+*.trace
+
+# Performance reports
+performance_results/
+
+
+# --------------------------------------------------
+# 9. Logs
+# --------------------------------------------------
+
+*.log
+logs/
+log/
+
+
+# --------------------------------------------------
+# 10. IDE and Editor Files
+# --------------------------------------------------
+
+# Visual Studio Code
+.vscode/
+
+# JetBrains
+.idea/
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.sln.docstates
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+\#*\#
+.#*
+
+
+# --------------------------------------------------
+# 11. Operating System Files
+# --------------------------------------------------
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+.Trash-*/
+
+
+# --------------------------------------------------
+# 12. Test Fixtures
+# --------------------------------------------------
+
+# Allow synthetic test datasets to be committed
+!tests/fixtures/
+!tests/fixtures/**/*.xlsx
+!tests/fixtures/**/*.csv
+!tests/fixtures/**/*.parquet
